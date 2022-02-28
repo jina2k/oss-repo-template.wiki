@@ -1,0 +1,5 @@
+## 2/21/2022
+This week I saw something interesting in class that could be somewhat applied to my project. The professor mentioned Eigen, which is a library that contains algorithms pertaining to linear algebra (https://gitlab.com/libeigen/eigen). Since our project (https://github.com/alexcwu1121/stress_in_beams_AR) uses linear algebra, I thought this would be of interest, something we could integrate into the project and use instead of manually making our own algorithms. However, Eigen is C++ and our project uses Java, so this wouldn't be a good fit.
+
+## 2/28/2022
+This week I setup my development environment for the project. I'm using IntelliJ for my IDE, and downloaded related packages to the project, such as OpenCV, Apache Ant, etc.

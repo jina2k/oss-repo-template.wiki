@@ -1,3 +1,6 @@
+## 3/14/2022
+This week I finished setting up my development environment and updated README accordingly as there were some discrepancies that caused issues with the installation. I also talked with the development team to see what we could work on first.
+
 ## 3/7/2022
 This week I continued setting up my development environment as I found out that the prior installation was just installing OpenCV. I also pushed a setup guide detailing how to install OpenCV for future developers.
 

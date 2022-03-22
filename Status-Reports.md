@@ -1,3 +1,6 @@
+## 3/21/2022
+This week I read up on some of the code related to some classes that we use, as one of our goals this semester is to clean up functions and classes. Specifically, I looked at MatMathUtils and MarkerUtils, which are 2 separate classes, with the intent to combine the two into one.
+
 ## 3/14/2022
 This week I finished setting up my development environment and updated README accordingly as there were some discrepancies that caused issues with the installation. I also talked with the development team to see what we could work on first.
 

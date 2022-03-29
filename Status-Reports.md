@@ -1,3 +1,6 @@
+## 3/28/2022
+This week I combined MatMathUtils and MarkerUtils, and cleaned up some of the code where duplicated code existed. I also opened a draft PR as I will continue to finish up this work and then get it reviewed by the project lead.
+
 ## 3/21/2022
 This week I read up on some of the code related to some classes that we use, as one of our goals this semester is to clean up functions and classes. Specifically, I looked at MatMathUtils and MarkerUtils, which are 2 separate classes, with the intent to combine the two into one.
 

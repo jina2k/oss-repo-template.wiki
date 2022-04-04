@@ -1,3 +1,6 @@
+## 4/4/2022
+This week I used inheritance to have Pose as a base class and MarkerOffset as a derived class, inheriting its properties and functions. I updated the PR and I am waiting for it to be reviewed by both the project lead and the other developer on the team.
+
 ## 3/28/2022
 This week I combined MatMathUtils and MarkerUtils, and cleaned up some of the code where duplicated code existed. I also opened a draft PR as I will continue to finish up this work and then get it reviewed by the project lead.
 

@@ -1,3 +1,12 @@
+## 4/11/2022
+This week I went over documentation in OpenCV to try to understand how simulations were made. The code in the repo was poorly documented, so I looked in the official documentation to try to understand how some library functions worked. Specifically,
+https://docs.opencv.org/4.x/d7/d00/tutorial_meanshift.html
+https://docs.opencv.org/4.x/d1/dc5/tutorial_background_subtraction.html
+https://docs.opencv.org/4.x/d9/dab/tutorial_homography.html
+https://docs.opencv.org/4.x/de/d7a/tutorial_table_of_content_core.html
+https://docs.opencv.org/4.x/d7/da8/tutorial_table_of_content_imgproc.html
+And it seemed specifically that calib3d.projectpoints and imgproc.arrowedline were used to draw the stresses in the beams.
+
 ## 4/4/2022
 This week I used inheritance to have Pose as a base class and MarkerOffset as a derived class, inheriting its properties and functions. I updated the PR and I am waiting for it to be reviewed by both the project lead and the other developer on the team.
 

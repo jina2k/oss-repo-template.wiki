@@ -1,3 +1,6 @@
+## 4/18/2022
+This week I continued taking notes on how simulations worked. I also talked with my group member on various parts of the code.
+
 ## 4/11/2022
 This week I went over documentation in OpenCV to try to understand how simulations were made. The code in the repo was poorly documented, so I looked in the official documentation to try to understand how some library functions worked. Specifically,
 
